@@ -1,0 +1,13 @@
+cooler_id,area,shop_type,model_type,age_years,repairs_last_12m,avg_internal_temp_c,complaints_last_90d,days_since_service,area_power_cuts_per_week,daily_door_openings,repair_cost_last_12m,shop_monthly_sales_rs
+MSY-01,Chaura Bazaar,Sweet shop,Double door 400 L,1.6,0,4.3,1,101,4.1,144,0,82000
+MSY-02,Giaspura,Kiryana store,Double door 400 L,1.6,0,4.2,0,330,4.7,71,0,44500
+MSY-03,Jamalpur,Sweet shop,Single door 300 L,five,0,5.0,0,413,5.4,74,0,69500
+MSY-04,Haibowal,Tea / juice stall,Double door 400 L,2.2,0,4.4,0,408,2.9,41,0,9500
+MSY-05,BRS Nagar,Kiryana store,Single door 300 L,6.3,1,6.3,0,,1.6,122,5400,24500
+MSY-06,Chandigarh Road,Tea / juice stall,Single door 300 L,4.4,1,7.1,0,174,1.9,59,2550,10500
+MSY-07,Ferozepur Road,Cafe / fast food,Mini 110 L,-3,0,4.7,0,343,2.3,213,0,51000
+MSY-08,Ferozepur Road,Tea / juice stall,Single door 300 L,5.0,0,6.3,0,100,2.5,108,0,24000
+MSY-09,Sarabha Nagar,Cafe / fast food,Triple door 600 L,4.3,0,3.1,0,98,0.8,202,0,80500
+MSY-10,Giaspura,Kiryana store,Single door 300 L,8.3,3,8.3,2,195,6.0,61,16850,37500
+MSY-11,Ghumar Mandi,Dhaba,Single door 300 L,2.6,1,4.5,0,23,0.0,208,,114500
+MSY-12,Chaura Bazaar,Sweet shop,Single door 300 L,9.6,4,7.0,1,158,4.0,148,17800,64500

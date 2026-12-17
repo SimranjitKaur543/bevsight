@@ -1,0 +1,31 @@
+cooler_id,area,shop_type,model_type,age_years,repairs_last_12m,avg_internal_temp_c,complaints_last_90d,days_since_service,area_power_cuts_per_week,daily_door_openings,repair_cost_last_12m,shop_monthly_sales_rs
+MY-001,Chandigarh Road,Kiryana store,Single door 300 L,5.0,0,5.3,1,297,4.7,98,0,21000
+MY-002,Giaspura,Kiryana store,Double door 400 L,2.7,3,5.9,1,341,4.3,131,9800,47500
+MY-003,Sarabha Nagar,Kiryana store,Double door 400 L,4.3,0,3.7,0,79,0.1,61,0,15000
+MY-004,Chaura Bazaar,Kiryana store,Mini 110 L,1.1,1,4.3,0,197,2.5,118,5350,22000
+MY-005,Focal Point,Kiryana store,Single door 300 L,2.2,0,5.5,1,415,6.8,118,0,45000
+MY-006,Civil Lines,Sweet shop,Double door 400 L,8.8,1,5.7,1,147,2.1,121,5800,64000
+MY-007,Chaura Bazaar,Cafe / fast food,Double door 400 L,7.3,1,7.2,1,93,3.4,185,5200,42000
+MY-008,Ghumar Mandi,Kiryana store,Single door 300 L,5.1,2,5.0,0,116,3.0,130,11800,27000
+MY-009,Chaura Bazaar,Kiryana store,Single door 300 L,4.6,0,5.2,0,139,2.8,89,0,56500
+MY-010,Chaura Bazaar,Dhaba,Single door 300 L,2.0,1,4.6,0,377,3.6,257,4450,109500
+MY-011,Civil Lines,Kiryana store,Mini 110 L,12.0,2,8.4,1,320,2.9,109,9400,46500
+MY-012,Giaspura,Kiryana store,Single door 300 L,6.7,1,4.7,0,412,6.6,127,6000,45500
+MY-013,Haibowal,Sweet shop,Mini 110 L,0.4,0,5.3,0,31,5.0,148,0,82500
+MY-014,Giaspura,Sweet shop,Single door 300 L,7.3,2,7.9,2,370,5.3,88,10250,71000
+MY-015,Shimlapuri,Cafe / fast food,Single door 300 L,4.7,3,6.9,2,244,5.4,201,9350,91000
+MY-016,Sarabha Nagar,Departmental store,Mini 110 L,2.8,1,4.5,0,389,1.1,295,5100,55500
+MY-017,Civil Lines,Dhaba,Single door 300 L,4.0,3,5.6,0,330,0.0,164,14900,79000
+MY-018,Chandigarh Road,Kiryana store,Double door 400 L,3.5,1,6.6,1,124,4.1,126,2850,51500
+MY-019,Haibowal,Kiryana store,Double door 400 L,5.1,2,3.8,0,356,2.5,103,6200,45000
+MY-020,Giaspura,Kiryana store,Double door 400 L,2.9,2,6.4,0,265,4.0,124,7950,57500
+MY-021,Model Town,Kiryana store,Single door 300 L,6.4,1,6.7,0,47,3.5,47,3300,33000
+MY-022,Dugri,Tea / juice stall,Single door 300 L,4.7,2,3.9,0,234,1.8,33,9300,15000
+MY-023,Shimlapuri,Kiryana store,Double door 400 L,6.5,3,7.2,1,204,4.8,120,15250,49500
+MY-024,Sarabha Nagar,Dhaba,Single door 300 L,2.8,1,5.1,0,241,0.5,221,2000,48500
+MY-025,Giaspura,Dhaba,Double door 400 L,5.9,1,5.8,1,345,5.9,200,5450,118000
+MY-026,Chaura Bazaar,Tea / juice stall,Mini 110 L,2.2,2,5.4,1,298,2.5,77,9650,33000
+MY-027,Chandigarh Road,Dhaba,Double door 400 L,5.7,4,7.5,1,203,1.4,81,14400,34000
+MY-028,Sarabha Nagar,Tea / juice stall,Single door 300 L,2.4,2,6.5,0,415,1.1,33,9100,17500
+MY-029,Shimlapuri,Sweet shop,Single door 300 L,1.1,1,3.8,0,187,4.2,90,2050,72000
+MY-030,Focal Point,Dhaba,Single door 300 L,12.0,0,6.7,0,29,1.6,244,0,111000

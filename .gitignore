@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# The live cooler list and its backups are created by the website itself.
+# Online it starts from data/cooler_fleet.csv (the original 500 sample coolers).
+data/cooler_list.csv
+data/backups/

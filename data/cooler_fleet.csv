@@ -1,0 +1,501 @@
+cooler_id,area,lat,lng,shop_type,model_type,age_years,repairs_last_12m,avg_internal_temp_c,complaints_last_90d,days_since_service,area_power_cuts_per_week,daily_door_openings,repair_cost_last_12m,shop_monthly_sales_rs
+CL-20001,Civil Lines,30.90058,75.83081,Cafe / fast food,Single door 300 L,2.9,1,4.8,0,12,0.8,123,5600,40500
+CL-20002,Civil Lines,30.91723,75.84463,Cafe / fast food,Mini 110 L,4.7,0,6.3,0,341,1.4,80,0,44000
+CL-20003,Sarabha Nagar,30.87915,75.80056,Sweet shop,Single door 300 L,4.1,2,4.1,0,48,0.0,98,6550,50000
+CL-20004,Jamalpur,30.91787,75.91368,Dhaba,Double door 400 L,3.2,0,5.1,0,108,4.7,160,0,54000
+CL-20005,Ghumar Mandi,30.89688,75.84478,Departmental store,Mini 110 L,5.1,1,4.4,1,372,2.5,290,6400,150500
+CL-20006,Ferozepur Road,30.90859,75.80723,Sweet shop,Double door 400 L,4.1,2,4.7,0,160,2.7,121,11100,61500
+CL-20007,Chandigarh Road,30.90806,75.89483,Kiryana store,Double door 400 L,1.3,1,5.5,0,70,1.7,135,6400,15000
+CL-20008,Chandigarh Road,30.91642,75.88373,Cafe / fast food,Single door 300 L,3.6,1,5.0,0,174,2.7,158,1900,63500
+CL-20009,Dugri,30.85769,75.84055,Sweet shop,Double door 400 L,5.5,1,4.6,0,117,2.5,199,3050,69000
+CL-20010,Model Town,30.89071,75.85349,Cafe / fast food,Single door 300 L,2.2,0,5.9,0,194,2.1,97,0,90500
+CL-20011,Chaura Bazaar,30.92253,75.85557,Kiryana store,Single door 300 L,3.1,0,2.9,0,292,2.4,41,0,33000
+CL-20012,Haibowal,30.92891,75.82177,Tea / juice stall,Single door 300 L,6.9,4,8.3,1,204,4.5,77,18850,10500
+CL-20013,Dugri,30.85313,75.83804,Kiryana store,Single door 300 L,2.9,1,4.7,0,192,1.4,58,4550,57000
+CL-20014,Shimlapuri,30.87485,75.87243,Tea / juice stall,Single door 300 L,7.1,1,6.8,0,180,3.8,85,5150,8000
+CL-20015,Giaspura,30.87458,75.87709,Departmental store,Double door 400 L,2.5,0,3.9,1,354,5.9,238,0,116000
+CL-20016,Giaspura,30.86421,75.88047,Kiryana store,Single door 300 L,4.4,1,5.4,0,201,4.7,63,1850,16000
+CL-20017,Focal Point,30.89067,75.90524,Cafe / fast food,Mini 110 L,2.6,2,6.5,1,289,3.1,166,11700,56000
+CL-20018,Chandigarh Road,30.90095,75.90008,Kiryana store,Single door 300 L,2.1,1,4.1,0,129,1.4,41,4750,51000
+CL-20019,Ferozepur Road,30.90107,75.81409,Dhaba,Single door 300 L,0.9,2,4.8,0,253,2.1,162,4450,100500
+CL-20020,Dugri,30.84932,75.82984,Departmental store,Single door 300 L,3.2,1,5.1,0,250,0.7,288,3450,130000
+CL-20021,Dugri,30.86186,75.83072,Kiryana store,Single door 300 L,8.2,0,4.1,0,109,1.2,56,0,46000
+CL-20022,Chaura Bazaar,30.9094,75.85247,Kiryana store,Single door 300 L,1.9,2,4.4,0,125,3.0,131,9500,21000
+CL-20023,Giaspura,30.86707,75.88073,Tea / juice stall,Double door 400 L,3.3,0,4.4,0,217,2.5,74,0,26500
+CL-20024,Focal Point,30.88947,75.90907,Kiryana store,Double door 400 L,1.9,0,3.6,0,59,6.5,59,0,31000
+CL-20025,Model Town,30.89558,75.84374,Sweet shop,Single door 300 L,6.8,3,8.2,1,247,0.8,85,11850,43500
+CL-20026,Jamalpur,30.91768,75.91544,Kiryana store,Single door 300 L,6.7,2,7.1,1,15,4.8,76,11050,29000
+CL-20027,Model Town,30.89932,75.84283,Sweet shop,Single door 300 L,1.6,0,3.9,0,103,2.0,153,0,26000
+CL-20028,Chandigarh Road,30.90851,75.88709,Kiryana store,Single door 300 L,3.0,0,5.2,0,99,3.8,139,0,26000
+CL-20029,Haibowal,30.92785,75.82745,Kiryana store,Double door 400 L,2.8,0,3.7,0,401,2.1,50,0,34000
+CL-20030,BRS Nagar,30.88569,75.80188,Kiryana store,Double door 400 L,2.1,0,4.4,0,405,3.4,119,0,56500
+CL-20031,Ghumar Mandi,30.90117,75.83814,Kiryana store,Single door 300 L,6.3,0,3.9,0,394,1.3,114,0,42000
+CL-20032,Dugri,30.85605,75.83689,Departmental store,Double door 400 L,5.6,1,6.9,0,367,0.0,276,4250,90000
+CL-20033,Giaspura,30.87491,75.87918,Sweet shop,Single door 300 L,3.5,0,4.9,0,379,5.7,108,0,79000
+CL-20034,Ferozepur Road,30.89647,75.81477,Sweet shop,Single door 300 L,3.5,0,4.4,1,374,2.0,166,0,62500
+CL-20035,Civil Lines,30.91929,75.83556,Dhaba,Mini 110 L,1.6,0,3.9,0,331,0.5,202,0,91000
+CL-20036,Civil Lines,30.90768,75.83735,Cafe / fast food,Double door 400 L,3.1,1,4.0,0,59,1.3,172,4150,31500
+CL-20037,Dugri,30.8529,75.83434,Tea / juice stall,Single door 300 L,4.8,1,3.8,0,396,4.3,102,4400,26000
+CL-20038,Chandigarh Road,30.91614,75.89116,Sweet shop,Double door 400 L,2.7,0,5.9,1,398,3.3,124,0,63500
+CL-20039,Ferozepur Road,30.89805,75.81516,Sweet shop,Single door 300 L,2.3,0,4.5,0,258,2.8,142,0,51000
+CL-20040,Chandigarh Road,30.9079,75.88857,Sweet shop,Single door 300 L,2.3,2,5.3,0,27,0.7,107,7500,29000
+CL-20041,Chaura Bazaar,30.91954,75.85467,Kiryana store,Single door 300 L,4.6,0,5.2,0,139,2.8,89,0,56500
+CL-20042,Chaura Bazaar,30.91036,75.84245,Dhaba,Single door 300 L,8.1,2,7.1,1,417,2.7,102,5900,89000
+CL-20043,Ferozepur Road,30.88472,75.81077,Kiryana store,Double door 400 L,6.1,2,7.5,2,400,2.3,133,6900,30000
+CL-20044,Giaspura,30.86655,75.89178,Kiryana store,Double door 400 L,6.2,2,7.6,0,258,4.9,117,8650,48500
+CL-20045,Dugri,30.85803,75.82886,Kiryana store,Single door 300 L,0.9,0,4.0,0,169,3.5,124,0,56000
+CL-20046,Chandigarh Road,30.90899,75.89464,Kiryana store,Double door 400 L,4.0,3,8.5,1,178,3.9,133,10900,23500
+CL-20047,Jamalpur,30.91504,75.91825,Dhaba,Single door 300 L,6.1,1,3.5,0,300,5.1,137,4250,46000
+CL-20048,BRS Nagar,30.90021,75.81041,Cafe / fast food,Single door 300 L,4.8,0,4.2,0,106,0.1,187,0,82500
+CL-20049,Ghumar Mandi,30.89632,75.83356,Kiryana store,Double door 400 L,2.7,0,4.8,0,108,2.2,46,0,49500
+CL-20050,Civil Lines,30.91119,75.8411,Dhaba,Double door 400 L,10.6,2,7.7,3,157,1.2,229,8100,43000
+CL-20051,Focal Point,30.89087,75.89892,Kiryana store,Single door 300 L,2.4,0,4.3,0,57,3.5,95,0,37500
+CL-20052,Ferozepur Road,30.915,75.81078,Kiryana store,Double door 400 L,5.2,2,6.9,0,64,1.1,98,6450,27500
+CL-20053,Dugri,30.85625,75.82474,Cafe / fast food,Single door 300 L,8.2,2,7.2,0,15,1.5,147,6600,99500
+CL-20054,Civil Lines,30.90166,75.82994,Kiryana store,Single door 300 L,4.7,1,5.8,2,70,1.1,93,3700,28500
+CL-20055,Haibowal,30.92129,75.81859,Cafe / fast food,Single door 300 L,1.1,0,3.5,1,112,3.7,133,0,89000
+CL-20056,Sarabha Nagar,30.87537,75.81635,Dhaba,Single door 300 L,4.1,1,3.9,0,182,0.8,95,1600,86500
+CL-20057,Civil Lines,30.91997,75.83632,Kiryana store,Mini 110 L,12.0,2,8.4,1,320,2.9,109,9400,46500
+CL-20058,Ghumar Mandi,30.90216,75.84475,Departmental store,Mini 110 L,1.7,1,5.8,1,217,0.0,167,2800,109000
+CL-20059,Jamalpur,30.9199,75.9061,Sweet shop,Single door 300 L,3.8,1,5.1,0,175,4.2,81,2900,88000
+CL-20060,Focal Point,30.8876,75.91042,Kiryana store,Mini 110 L,12.0,6,10.1,0,221,5.3,51,28000,45000
+CL-20061,Chandigarh Road,30.90288,75.88292,Cafe / fast food,Single door 300 L,2.1,1,5.5,0,235,1.4,229,1650,69500
+CL-20062,Ghumar Mandi,30.90185,75.83251,Kiryana store,Single door 300 L,1.2,0,6.2,1,359,1.8,63,0,58000
+CL-20063,Dugri,30.85252,75.83029,Dhaba,Single door 300 L,2.5,0,4.7,0,110,2.9,174,0,63500
+CL-20064,BRS Nagar,30.88277,75.80022,Dhaba,Single door 300 L,2.0,0,3.8,0,195,3.7,121,0,103000
+CL-20065,Ferozepur Road,30.89242,75.79945,Tea / juice stall,Single door 300 L,6.5,3,6.3,1,182,1.3,45,14150,16500
+CL-20066,Jamalpur,30.91548,75.91283,Dhaba,Single door 300 L,4.8,2,7.2,2,353,4.4,235,5100,39500
+CL-20067,Focal Point,30.8983,75.90409,Tea / juice stall,Single door 300 L,1.5,0,4.3,0,298,2.7,49,0,30500
+CL-20068,BRS Nagar,30.88116,75.79815,Cafe / fast food,Mini 110 L,12.0,6,11.5,3,414,2.1,207,26700,50000
+CL-20069,Sarabha Nagar,30.88513,75.81576,Cafe / fast food,Single door 300 L,7.9,2,5.7,1,194,1.1,168,9600,98500
+CL-20070,Ghumar Mandi,30.90002,75.83935,Sweet shop,Single door 300 L,4.8,2,7.1,0,104,1.5,95,8350,66000
+CL-20071,Ferozepur Road,30.90371,75.8119,Dhaba,Double door 400 L,4.5,0,2.7,0,52,1.9,239,0,72000
+CL-20072,Giaspura,30.85746,75.88099,Dhaba,Double door 400 L,5.9,1,5.8,1,345,5.9,200,5450,118000
+CL-20073,Chandigarh Road,30.91162,75.89081,Cafe / fast food,Single door 300 L,0.6,1,3.1,0,54,1.9,86,3350,98500
+CL-20074,Model Town,30.88717,75.84867,Tea / juice stall,Single door 300 L,5.9,4,8.4,1,109,0.1,36,14950,25500
+CL-20075,Giaspura,30.86898,75.89025,Sweet shop,Double door 400 L,3.7,0,7.6,2,13,5.3,123,0,57000
+CL-20076,Sarabha Nagar,30.87628,75.81418,Kiryana store,Double door 400 L,4.3,0,3.7,0,79,0.1,61,0,15000
+CL-20077,Giaspura,30.86914,75.89064,Departmental store,Single door 300 L,2.8,0,4.0,0,279,5.5,315,0,50500
+CL-20078,Jamalpur,30.91262,75.91372,Kiryana store,Double door 400 L,2.8,1,4.9,0,343,3.3,123,4300,40500
+CL-20079,BRS Nagar,30.89179,75.8058,Departmental store,Double door 400 L,3.1,0,4.8,0,94,1.4,237,0,73000
+CL-20080,Dugri,30.85533,75.82862,Kiryana store,Single door 300 L,2.4,1,6.7,0,186,2.2,72,2950,59500
+CL-20081,Jamalpur,30.93415,75.90852,Kiryana store,Single door 300 L,1.4,0,5.2,0,67,4.5,83,0,24000
+CL-20082,Ferozepur Road,30.90229,75.8159,Kiryana store,Single door 300 L,4.3,0,4.5,0,141,1.2,63,0,35000
+CL-20083,Ghumar Mandi,30.90245,75.83561,Kiryana store,Mini 110 L,4.9,1,8.2,1,392,0.8,40,3200,42500
+CL-20084,Giaspura,30.8592,75.88936,Kiryana store,Single door 300 L,11.5,4,7.3,0,110,3.6,137,20400,35000
+CL-20085,Model Town,30.89342,75.84198,Cafe / fast food,Single door 300 L,0.9,1,4.6,1,370,0.1,209,4300,94500
+CL-20086,Giaspura,30.86254,75.88043,Kiryana store,Double door 400 L,5.8,2,6.5,0,46,6.3,62,8450,49000
+CL-20087,Sarabha Nagar,30.88803,75.81466,Kiryana store,Double door 400 L,5.6,1,6.0,1,114,1.9,68,1900,16000
+CL-20088,Haibowal,30.93353,75.82882,Dhaba,Mini 110 L,3.3,0,3.5,0,131,4.0,249,0,31500
+CL-20089,Jamalpur,30.93175,75.90463,Kiryana store,Single door 300 L,5.9,0,6.0,1,152,2.6,80,0,54500
+CL-20090,Jamalpur,30.91059,75.90759,Departmental store,Single door 300 L,6.7,0,4.5,0,122,5.1,321,0,122500
+CL-20091,Shimlapuri,30.8807,75.87025,Sweet shop,Single door 300 L,1.1,1,3.8,0,187,4.2,90,2050,72000
+CL-20092,Civil Lines,30.9165,75.83843,Tea / juice stall,Double door 400 L,1.2,1,2.0,0,409,1.0,119,5200,32000
+CL-20093,Model Town,30.87952,75.83696,Cafe / fast food,Single door 300 L,4.9,5,5.1,0,284,1.3,216,18900,89000
+CL-20094,Sarabha Nagar,30.88294,75.82021,Kiryana store,Single door 300 L,7.9,5,10.4,2,410,0.6,125,24150,23500
+CL-20095,Jamalpur,30.91164,75.91084,Departmental store,Mini 110 L,9.0,2,8.8,4,29,4.6,342,7700,173000
+CL-20096,Model Town,30.88897,75.84001,Dhaba,Single door 300 L,3.2,0,4.8,1,219,1.4,220,0,94000
+CL-20097,Ferozepur Road,30.8959,75.80079,Dhaba,Double door 400 L,7.6,2,6.7,0,188,2.3,195,7600,119000
+CL-20098,BRS Nagar,30.89076,75.79388,Tea / juice stall,Single door 300 L,2.4,0,3.9,0,80,2.8,92,0,14000
+CL-20099,Focal Point,30.89656,75.9063,Departmental store,Double door 400 L,3.2,0,2.1,0,37,1.8,216,0,169500
+CL-20100,Dugri,30.85899,75.84467,Cafe / fast food,Single door 300 L,4.1,1,5.4,0,293,3.1,178,2350,35500
+CL-20101,Model Town,30.89239,75.83795,Kiryana store,Single door 300 L,0.9,0,4.2,0,69,1.8,69,0,25000
+CL-20102,Chaura Bazaar,30.91776,75.85222,Kiryana store,Single door 300 L,4.8,1,5.2,0,304,4.2,118,6400,39000
+CL-20103,Sarabha Nagar,30.88178,75.80529,Cafe / fast food,Single door 300 L,0.8,0,4.2,0,91,0.1,184,0,55500
+CL-20104,Focal Point,30.89653,75.90351,Cafe / fast food,Double door 400 L,1.7,0,4.6,0,221,5.4,147,0,49000
+CL-20105,Giaspura,30.86174,75.88709,Kiryana store,Double door 400 L,4.3,1,6.9,1,331,5.7,81,6000,21500
+CL-20106,Jamalpur,30.91537,75.92089,Kiryana store,Double door 400 L,1.6,0,4.0,0,342,3.4,95,0,59000
+CL-20107,Giaspura,30.86907,75.88728,Tea / juice stall,Double door 400 L,2.9,1,4.9,0,51,3.9,83,6100,22500
+CL-20108,BRS Nagar,30.88947,75.79493,Dhaba,Double door 400 L,2.9,2,6.7,0,220,1.7,234,6350,59500
+CL-20109,Civil Lines,30.89664,75.83699,Departmental store,Single door 300 L,1.8,1,4.5,1,414,0.0,262,4300,96500
+CL-20110,Ghumar Mandi,30.90684,75.82984,Kiryana store,Single door 300 L,0.6,0,2.1,0,250,3.9,108,0,50500
+CL-20111,Chandigarh Road,30.91842,75.88929,Kiryana store,Double door 400 L,3.3,0,5.1,0,63,3.4,126,0,29500
+CL-20112,Haibowal,30.92224,75.82721,Cafe / fast food,Single door 300 L,2.1,0,5.9,0,266,2.0,74,0,47000
+CL-20113,Haibowal,30.92209,75.83237,Cafe / fast food,Single door 300 L,9.0,2,6.8,0,153,2.1,134,9600,39500
+CL-20114,Giaspura,30.85797,75.88094,Kiryana store,Single door 300 L,5.2,1,6.0,0,411,5.0,57,2000,24000
+CL-20115,Chandigarh Road,30.90853,75.90009,Kiryana store,Mini 110 L,2.2,1,5.0,0,289,1.6,77,4700,53500
+CL-20116,Model Town,30.89038,75.84054,Tea / juice stall,Double door 400 L,1.5,1,3.8,0,47,1.7,31,3550,10000
+CL-20117,Dugri,30.86323,75.84318,Dhaba,Double door 400 L,1.1,0,4.1,0,410,2.2,151,0,55000
+CL-20118,Civil Lines,30.90363,75.8481,Tea / juice stall,Double door 400 L,7.1,2,6.8,1,370,0.8,92,12000,30500
+CL-20119,Civil Lines,30.9158,75.83861,Cafe / fast food,Single door 300 L,3.4,2,8.1,0,150,1.7,189,9550,75500
+CL-20120,Model Town,30.89266,75.84269,Kiryana store,Single door 300 L,0.5,1,2.9,0,298,1.0,108,3250,55500
+CL-20121,Ghumar Mandi,30.90579,75.83977,Dhaba,Mini 110 L,2.6,1,4.5,0,126,3.1,150,2250,67500
+CL-20122,Chaura Bazaar,30.91677,75.84926,Cafe / fast food,Single door 300 L,3.6,2,6.5,0,29,4.5,218,6350,32000
+CL-20123,Giaspura,30.86224,75.87678,Sweet shop,Single door 300 L,1.6,0,3.7,0,354,5.6,180,0,77500
+CL-20124,Focal Point,30.89389,75.91364,Kiryana store,Double door 400 L,12.0,1,7.4,0,140,5.3,108,1700,36500
+CL-20125,Giaspura,30.87475,75.88284,Kiryana store,Single door 300 L,1.8,0,6.3,0,190,5.0,44,0,38500
+CL-20126,Model Town,30.89712,75.83273,Dhaba,Double door 400 L,1.0,0,5.3,0,364,2.4,186,0,118000
+CL-20127,Chandigarh Road,30.91027,75.90648,Tea / juice stall,Double door 400 L,1.0,1,5.9,0,208,0.7,46,1900,26500
+CL-20128,Model Town,30.8862,75.84416,Kiryana store,Single door 300 L,4.7,1,5.6,1,107,0.4,62,4250,24500
+CL-20129,Giaspura,30.86426,75.87487,Cafe / fast food,Single door 300 L,4.5,1,7.7,1,204,7.6,102,2700,84000
+CL-20130,Civil Lines,30.90427,75.84799,Tea / juice stall,Single door 300 L,6.2,1,6.1,0,100,0.6,56,2250,25500
+CL-20131,Shimlapuri,30.87908,75.87568,Departmental store,Single door 300 L,4.8,3,5.3,1,174,3.9,157,14300,170500
+CL-20132,Shimlapuri,30.8747,75.87927,Dhaba,Single door 300 L,2.0,0,4.3,0,254,3.2,85,0,65000
+CL-20133,Civil Lines,30.91565,75.84449,Cafe / fast food,Single door 300 L,10.0,2,6.5,1,388,0.5,207,5750,29500
+CL-20134,Focal Point,30.891,75.90129,Tea / juice stall,Single door 300 L,1.0,0,3.4,0,94,3.6,103,0,31000
+CL-20135,Dugri,30.8468,75.83265,Sweet shop,Single door 300 L,2.1,0,3.6,0,314,2.5,172,0,30000
+CL-20136,Dugri,30.86222,75.83613,Tea / juice stall,Mini 110 L,8.3,3,7.2,0,193,2.5,69,10000,23000
+CL-20137,Ferozepur Road,30.90562,75.80731,Kiryana store,Double door 400 L,0.6,0,3.5,0,87,1.6,122,0,40000
+CL-20138,Focal Point,30.88673,75.90065,Kiryana store,Mini 110 L,9.0,2,8.7,2,174,3.6,79,7150,17000
+CL-20139,Sarabha Nagar,30.87833,75.82158,Cafe / fast food,Single door 300 L,3.7,2,6.9,1,173,0.1,219,8800,81000
+CL-20140,Civil Lines,30.90331,75.83883,Kiryana store,Single door 300 L,5.4,1,8.3,1,290,1.1,92,3000,57000
+CL-20141,Shimlapuri,30.87713,75.86438,Tea / juice stall,Double door 400 L,4.6,1,5.3,0,77,2.8,98,3450,25500
+CL-20142,BRS Nagar,30.88173,75.79331,Kiryana store,Mini 110 L,8.0,1,7.5,1,147,1.2,75,2400,52000
+CL-20143,Haibowal,30.92848,75.82132,Tea / juice stall,Double door 400 L,3.1,0,5.8,0,85,2.8,64,0,25500
+CL-20144,Jamalpur,30.91077,75.91237,Kiryana store,Double door 400 L,1.3,0,4.1,0,143,5.3,77,0,47500
+CL-20145,Focal Point,30.89631,75.89891,Dhaba,Double door 400 L,3.2,0,4.3,0,333,5.4,130,0,117500
+CL-20146,Giaspura,30.86854,75.87929,Kiryana store,Single door 300 L,1.9,1,2.4,0,207,4.5,61,1900,43000
+CL-20147,Giaspura,30.86491,75.89728,Sweet shop,Mini 110 L,5.0,2,6.5,0,23,6.4,159,5550,49500
+CL-20148,Ghumar Mandi,30.90744,75.84129,Kiryana store,Single door 300 L,1.1,0,5.0,0,276,1.1,52,0,23000
+CL-20149,Jamalpur,30.9307,75.90935,Departmental store,Single door 300 L,1.4,0,3.5,1,137,2.9,121,0,137500
+CL-20150,Shimlapuri,30.88378,75.88583,Dhaba,Single door 300 L,2.9,1,3.6,0,413,4.4,186,2400,82500
+CL-20151,Ferozepur Road,30.89392,75.81298,Kiryana store,Mini 110 L,6.0,1,6.3,2,407,2.7,82,2950,20500
+CL-20152,Chandigarh Road,30.90319,75.89252,Kiryana store,Double door 400 L,3.5,1,6.6,1,124,4.1,126,2850,51500
+CL-20153,Chaura Bazaar,30.91296,75.85052,Tea / juice stall,Mini 110 L,6.6,2,7.3,0,44,4.2,98,5800,23500
+CL-20154,Jamalpur,30.9119,75.9123,Departmental store,Single door 300 L,1.6,0,4.8,1,395,3.7,166,0,132500
+CL-20155,Jamalpur,30.91906,75.91833,Sweet shop,Single door 300 L,9.8,1,7.5,1,98,4.1,71,5350,62000
+CL-20156,Giaspura,30.86775,75.88593,Departmental store,Mini 110 L,1.7,0,4.8,0,153,4.5,355,0,141500
+CL-20157,Civil Lines,30.90335,75.83798,Dhaba,Single door 300 L,4.0,3,5.6,0,330,0.0,164,14900,79000
+CL-20158,Dugri,30.85723,75.84186,Tea / juice stall,Single door 300 L,4.7,2,3.9,0,234,1.8,33,9300,15000
+CL-20159,Jamalpur,30.91632,75.90446,Kiryana store,Single door 300 L,3.0,2,5.8,0,253,4.2,124,8750,54000
+CL-20160,Ferozepur Road,30.89958,75.8074,Kiryana store,Single door 300 L,6.0,2,7.7,0,53,1.7,72,6500,52500
+CL-20161,Ferozepur Road,30.89919,75.80362,Tea / juice stall,Single door 300 L,3.5,2,5.2,0,147,3.1,69,7100,24500
+CL-20162,Civil Lines,30.90664,75.84746,Departmental store,Single door 300 L,4.8,3,5.5,0,259,3.1,262,14900,59500
+CL-20163,Civil Lines,30.92084,75.84796,Kiryana store,Single door 300 L,7.7,1,5.0,0,329,0.5,56,6100,25000
+CL-20164,Jamalpur,30.91703,75.91534,Dhaba,Single door 300 L,1.3,0,5.3,0,410,3.7,242,0,100500
+CL-20165,Model Town,30.87801,75.843,Kiryana store,Double door 400 L,10.5,1,8.8,0,200,1.7,100,3400,16000
+CL-20166,Ferozepur Road,30.90484,75.81452,Kiryana store,Mini 110 L,3.0,2,7.6,0,135,2.4,44,6250,28000
+CL-20167,Haibowal,30.92605,75.82196,Sweet shop,Single door 300 L,1.7,1,2.3,0,148,1.7,193,2950,38500
+CL-20168,Jamalpur,30.93115,75.90638,Cafe / fast food,Single door 300 L,0.5,0,4.4,0,415,4.5,140,0,99500
+CL-20169,Chaura Bazaar,30.90819,75.85687,Sweet shop,Mini 110 L,2.7,0,6.3,0,82,2.7,84,0,85500
+CL-20170,Ferozepur Road,30.90036,75.81176,Kiryana store,Mini 110 L,1.2,0,3.6,0,160,2.2,114,0,23000
+CL-20171,Focal Point,30.88437,75.90592,Departmental store,Single door 300 L,8.5,2,7.7,0,16,3.7,231,7450,135500
+CL-20172,Jamalpur,30.91234,75.91278,Tea / juice stall,Double door 400 L,2.2,0,3.6,0,157,3.5,67,0,15500
+CL-20173,Jamalpur,30.91961,75.9121,Kiryana store,Single door 300 L,3.3,1,5.3,0,58,6.0,60,3300,19000
+CL-20174,Haibowal,30.93153,75.83682,Cafe / fast food,Double door 400 L,2.6,0,4.3,0,96,3.6,108,0,50500
+CL-20175,Shimlapuri,30.87177,75.88652,Kiryana store,Single door 300 L,4.2,0,3.2,0,181,2.9,100,0,46000
+CL-20176,Chandigarh Road,30.90785,75.89929,Departmental store,Single door 300 L,4.3,2,5.6,1,158,3.2,240,11100,178000
+CL-20177,Dugri,30.86493,75.83243,Tea / juice stall,Single door 300 L,3.9,0,5.7,0,143,1.9,46,0,18000
+CL-20178,Haibowal,30.92129,75.83485,Kiryana store,Single door 300 L,0.9,0,4.4,0,250,3.6,66,0,21000
+CL-20179,Civil Lines,30.9095,75.84498,Dhaba,Single door 300 L,3.9,1,5.8,1,408,0.9,192,4150,84000
+CL-20180,BRS Nagar,30.89805,75.80572,Dhaba,Double door 400 L,2.5,0,4.4,0,318,0.9,200,0,45000
+CL-20181,Ferozepur Road,30.89573,75.80437,Cafe / fast food,Single door 300 L,0.5,0,3.5,0,223,2.0,174,0,72000
+CL-20182,Ghumar Mandi,30.90097,75.84469,Kiryana store,Double door 400 L,12.0,3,8.6,0,372,1.9,124,13050,22500
+CL-20183,Dugri,30.85898,75.83676,Kiryana store,Single door 300 L,3.4,1,4.8,0,127,2.3,126,2050,41500
+CL-20184,Sarabha Nagar,30.89698,75.82195,Dhaba,Double door 400 L,2.1,0,4.2,0,339,1.1,182,0,72500
+CL-20185,Dugri,30.86714,75.84386,Cafe / fast food,Single door 300 L,7.2,3,6.1,0,19,4.0,186,12800,69000
+CL-20186,Chandigarh Road,30.915,75.89683,Kiryana store,Single door 300 L,6.7,1,6.9,0,159,5.6,80,5500,53500
+CL-20187,Shimlapuri,30.88277,75.87822,Cafe / fast food,Single door 300 L,6.2,1,5.4,0,24,4.5,77,4000,72000
+CL-20188,Focal Point,30.89104,75.90708,Cafe / fast food,Single door 300 L,6.1,2,8.8,0,101,4.6,89,5500,71500
+CL-20189,Model Town,30.89713,75.83629,Departmental store,Mini 110 L,6.9,1,6.1,1,396,3.5,316,4600,70500
+CL-20190,Jamalpur,30.90619,75.90166,Cafe / fast food,Single door 300 L,2.0,1,2.9,1,245,4.7,230,2700,46000
+CL-20191,Ghumar Mandi,30.90627,75.84462,Cafe / fast food,Double door 400 L,8.9,0,7.6,0,257,2.7,186,0,34000
+CL-20192,BRS Nagar,30.8856,75.79409,Sweet shop,Double door 400 L,5.5,0,6.9,2,252,1.2,169,0,85500
+CL-20193,Giaspura,30.86333,75.88445,Sweet shop,Double door 400 L,1.9,1,4.2,0,127,5.3,150,2750,26500
+CL-20194,Shimlapuri,30.87155,75.88137,Cafe / fast food,Mini 110 L,5.4,0,3.3,0,303,5.0,112,0,38500
+CL-20195,BRS Nagar,30.89428,75.7954,Kiryana store,Single door 300 L,4.4,0,4.9,0,73,2.6,58,0,39500
+CL-20196,Civil Lines,30.92349,75.8391,Kiryana store,Double door 400 L,3.2,0,3.5,0,350,1.3,109,0,46500
+CL-20197,BRS Nagar,30.89114,75.8047,Cafe / fast food,Single door 300 L,1.7,1,6.0,0,389,2.7,186,6050,88000
+CL-20198,Giaspura,30.86226,75.89346,Tea / juice stall,Double door 400 L,6.8,1,5.1,0,98,7.0,74,6450,15500
+CL-20199,Civil Lines,30.91965,75.84153,Cafe / fast food,Single door 300 L,2.0,1,5.9,0,287,3.2,206,5100,42500
+CL-20200,Haibowal,30.92444,75.82813,Departmental store,Double door 400 L,4.7,0,4.8,0,361,5.6,225,0,169000
+CL-20201,Ghumar Mandi,30.91685,75.83853,Kiryana store,Single door 300 L,7.5,2,8.1,1,334,0.0,123,7500,50000
+CL-20202,Ghumar Mandi,30.90137,75.83645,Kiryana store,Single door 300 L,5.1,1,5.9,1,67,1.4,48,6300,26000
+CL-20203,Ferozepur Road,30.90147,75.80158,Kiryana store,Single door 300 L,10.2,5,8.2,4,370,2.5,86,15400,26000
+CL-20204,Haibowal,30.93334,75.8186,Dhaba,Single door 300 L,2.1,1,4.7,0,327,2.9,208,3100,95000
+CL-20205,Sarabha Nagar,30.88033,75.81404,Dhaba,Double door 400 L,5.7,1,6.1,0,218,0.5,146,2650,30500
+CL-20206,Shimlapuri,30.88334,75.88567,Dhaba,Single door 300 L,2.1,2,4.6,0,131,3.6,238,10150,65500
+CL-20207,BRS Nagar,30.88514,75.80823,Kiryana store,Single door 300 L,12.0,2,8.0,1,361,1.0,94,10550,21000
+CL-20208,Dugri,30.85362,75.8242,Dhaba,Single door 300 L,1.5,0,3.2,0,288,2.7,116,0,58500
+CL-20209,Civil Lines,30.91126,75.83965,Dhaba,Double door 400 L,3.2,1,5.2,0,42,0.9,143,4350,116500
+CL-20210,Jamalpur,30.91221,75.91821,Dhaba,Single door 300 L,6.7,1,5.7,1,263,3.6,168,3500,54000
+CL-20211,Giaspura,30.86302,75.87372,Kiryana store,Double door 400 L,3.1,1,3.6,0,28,4.5,136,4950,37000
+CL-20212,Civil Lines,30.91271,75.85076,Tea / juice stall,Mini 110 L,1.5,0,4.8,0,343,2.0,62,0,20500
+CL-20213,Chaura Bazaar,30.92205,75.84397,Kiryana store,Mini 110 L,1.1,1,4.3,0,197,2.5,118,5350,22000
+CL-20214,Dugri,30.85642,75.82735,Sweet shop,Double door 400 L,9.3,3,8.8,1,80,1.7,178,8900,35000
+CL-20215,Haibowal,30.92845,75.8192,Kiryana store,Double door 400 L,3.6,1,5.0,0,334,3.6,100,3500,17500
+CL-20216,Sarabha Nagar,30.88712,75.81111,Kiryana store,Mini 110 L,10.3,2,8.0,0,315,0.6,51,6900,26000
+CL-20217,Haibowal,30.93359,75.81979,Dhaba,Single door 300 L,5.5,0,5.1,0,31,6.3,236,0,108000
+CL-20218,Civil Lines,30.91224,75.84147,Tea / juice stall,Double door 400 L,4.4,0,3.6,0,406,0.0,112,0,22000
+CL-20219,Model Town,30.89501,75.83524,Sweet shop,Double door 400 L,4.0,0,5.4,0,163,2.3,178,0,38500
+CL-20220,Civil Lines,30.91584,75.84927,Tea / juice stall,Single door 300 L,5.8,0,6.1,0,25,2.5,76,0,14500
+CL-20221,Model Town,30.88745,75.83254,Tea / juice stall,Mini 110 L,3.0,0,3.9,0,32,2.6,99,0,27000
+CL-20222,Shimlapuri,30.88244,75.87684,Cafe / fast food,Single door 300 L,4.7,3,6.9,2,244,5.4,201,9350,91000
+CL-20223,Chaura Bazaar,30.90776,75.85152,Dhaba,Single door 300 L,2.0,1,4.6,0,377,3.6,257,4450,109500
+CL-20224,Sarabha Nagar,30.87729,75.81358,Tea / juice stall,Single door 300 L,2.4,2,6.5,0,415,1.1,33,9100,17500
+CL-20225,Ferozepur Road,30.90117,75.81179,Kiryana store,Single door 300 L,7.9,1,7.4,0,103,3.7,75,5050,54000
+CL-20226,Chaura Bazaar,30.91339,75.83538,Sweet shop,Single door 300 L,1.4,0,2.4,0,138,4.5,74,0,77000
+CL-20227,Ghumar Mandi,30.90623,75.83983,Kiryana store,Mini 110 L,0.3,2,5.3,0,8,2.2,130,10450,32500
+CL-20228,Dugri,30.86274,75.84358,Departmental store,Single door 300 L,0.9,0,3.8,0,342,3.6,194,0,98500
+CL-20229,Ferozepur Road,30.90877,75.80519,Cafe / fast food,Single door 300 L,5.8,0,5.6,0,342,1.8,214,0,68500
+CL-20230,Ferozepur Road,30.90755,75.81289,Kiryana store,Single door 300 L,8.2,5,6.4,0,35,3.1,112,14900,46000
+CL-20231,BRS Nagar,30.88866,75.79374,Kiryana store,Single door 300 L,10.0,1,8.2,1,277,1.7,69,5700,28000
+CL-20232,Haibowal,30.92271,75.82512,Kiryana store,Double door 400 L,2.4,0,3.4,0,299,3.6,58,0,56000
+CL-20233,Sarabha Nagar,30.87976,75.82048,Kiryana store,Double door 400 L,2.8,1,5.0,0,276,2.5,80,4600,28500
+CL-20234,Chandigarh Road,30.91259,75.89727,Kiryana store,Single door 300 L,2.8,1,6.1,1,91,2.8,97,4500,56500
+CL-20235,Giaspura,30.86784,75.88987,Sweet shop,Single door 300 L,8.3,5,8.3,4,377,4.5,101,20300,70000
+CL-20236,Model Town,30.88451,75.84656,Tea / juice stall,Single door 300 L,4.6,0,4.8,0,118,0.8,80,0,23500
+CL-20237,Civil Lines,30.9064,75.84443,Kiryana store,Mini 110 L,3.1,1,6.4,2,83,1.4,76,4800,16000
+CL-20238,Ferozepur Road,30.90707,75.80876,Kiryana store,Double door 400 L,2.6,0,5.2,0,250,3.2,108,0,19000
+CL-20239,Chaura Bazaar,30.92042,75.85221,Tea / juice stall,Mini 110 L,2.2,2,5.4,1,298,2.5,77,9650,33000
+CL-20240,Model Town,30.89253,75.84318,Sweet shop,Single door 300 L,3.9,1,4.5,0,250,0.0,152,1800,54000
+CL-20241,Haibowal,30.92352,75.8273,Dhaba,Single door 300 L,1.9,1,3.1,0,172,3.4,163,6300,92000
+CL-20242,Chandigarh Road,30.91297,75.8888,Kiryana store,Single door 300 L,5.0,0,5.3,1,297,4.7,98,0,21000
+CL-20243,Haibowal,30.92485,75.83529,Kiryana store,Double door 400 L,5.1,2,3.8,0,356,2.5,103,6200,45000
+CL-20244,Chaura Bazaar,30.91627,75.84697,Sweet shop,Single door 300 L,4.0,2,4.6,0,46,2.0,192,4600,86500
+CL-20245,Shimlapuri,30.87381,75.87568,Dhaba,Double door 400 L,4.2,2,7.4,0,251,4.8,167,11450,72500
+CL-20246,Chaura Bazaar,30.92575,75.8488,Tea / juice stall,Single door 300 L,7.6,2,5.5,3,334,3.1,73,6150,23000
+CL-20247,Focal Point,30.88751,75.90568,Kiryana store,Double door 400 L,2.0,0,3.2,0,91,4.1,119,0,27000
+CL-20248,Chandigarh Road,30.92101,75.90252,Dhaba,Double door 400 L,3.4,0,3.2,0,114,2.4,246,0,84000
+CL-20249,Giaspura,30.86363,75.87724,Sweet shop,Single door 300 L,7.3,2,7.9,2,370,5.3,88,10250,71000
+CL-20250,Ghumar Mandi,30.89931,75.8473,Sweet shop,Single door 300 L,6.9,4,9.3,3,64,1.9,107,15500,61500
+CL-20251,Giaspura,30.86265,75.88494,Tea / juice stall,Single door 300 L,2.9,1,6.3,0,48,4.6,97,5300,19000
+CL-20252,Chaura Bazaar,30.91011,75.85136,Sweet shop,Single door 300 L,4.4,1,5.3,0,205,6.4,113,4050,27000
+CL-20253,Sarabha Nagar,30.88588,75.81533,Dhaba,Double door 400 L,1.7,0,3.0,0,294,1.2,119,0,111500
+CL-20254,Sarabha Nagar,30.89103,75.82163,Departmental store,Single door 300 L,6.6,3,6.8,0,317,0.9,339,7850,129000
+CL-20255,Focal Point,30.89514,75.90237,Departmental store,Double door 400 L,1.4,1,2.6,0,79,4.5,252,6450,115500
+CL-20256,Chaura Bazaar,30.91849,75.84462,Dhaba,Single door 300 L,7.1,1,7.7,2,121,2.6,191,4300,79500
+CL-20257,Jamalpur,30.91345,75.9166,Sweet shop,Single door 300 L,6.6,1,4.7,0,325,3.5,106,1500,35000
+CL-20258,Ghumar Mandi,30.91586,75.82778,Kiryana store,Double door 400 L,4.5,1,3.7,0,161,1.5,103,2250,55500
+CL-20259,Sarabha Nagar,30.88278,75.82033,Kiryana store,Mini 110 L,4.4,1,4.3,0,317,0.1,57,6200,54000
+CL-20260,Civil Lines,30.91277,75.84642,Kiryana store,Single door 300 L,2.8,1,2.8,0,406,1.8,69,2100,47000
+CL-20261,Civil Lines,30.91847,75.84287,Cafe / fast food,Double door 400 L,2.3,0,5.0,0,277,0.6,87,0,94500
+CL-20262,Haibowal,30.92915,75.819,Dhaba,Single door 300 L,5.1,1,4.6,0,54,6.0,188,6000,54000
+CL-20263,Ferozepur Road,30.89557,75.80595,Dhaba,Double door 400 L,7.6,2,9.3,1,275,2.6,120,8250,48500
+CL-20264,Jamalpur,30.92265,75.90202,Dhaba,Mini 110 L,8.6,2,7.4,2,205,5.0,249,4100,79500
+CL-20265,Chandigarh Road,30.91306,75.88896,Tea / juice stall,Single door 300 L,3.7,1,6.9,2,102,4.3,66,6400,26500
+CL-20266,Focal Point,30.90355,75.90563,Tea / juice stall,Double door 400 L,2.4,2,4.4,0,42,6.6,46,7350,29000
+CL-20267,Chandigarh Road,30.9101,75.88793,Sweet shop,Single door 300 L,0.6,0,3.7,0,375,1.5,151,0,27000
+CL-20268,Shimlapuri,30.88075,75.87334,Tea / juice stall,Single door 300 L,2.2,1,4.1,0,232,4.4,54,3950,30500
+CL-20269,Dugri,30.87349,75.83875,Kiryana store,Single door 300 L,4.0,1,4.5,0,137,2.4,97,3950,35500
+CL-20270,Ghumar Mandi,30.89952,75.8327,Kiryana store,Single door 300 L,5.1,2,5.0,0,116,3.0,130,11800,27000
+CL-20271,Sarabha Nagar,30.88855,75.81002,Kiryana store,Double door 400 L,4.9,5,6.9,1,132,1.5,88,16100,59000
+CL-20272,Dugri,30.84675,75.83167,Sweet shop,Single door 300 L,1.6,0,2.7,0,64,3.5,196,0,89500
+CL-20273,Jamalpur,30.91762,75.90902,Kiryana store,Mini 110 L,11.9,7,11.3,2,378,4.2,44,32400,44500
+CL-20274,Ghumar Mandi,30.90164,75.83207,Tea / juice stall,Single door 300 L,0.9,0,3.3,0,212,1.4,32,0,24000
+CL-20275,Ghumar Mandi,30.90442,75.83886,Cafe / fast food,Double door 400 L,4.7,0,4.9,0,257,0.1,89,0,25000
+CL-20276,Dugri,30.86061,75.84423,Cafe / fast food,Single door 300 L,1.2,0,3.6,0,92,2.4,176,0,80500
+CL-20277,Ghumar Mandi,30.91037,75.84933,Kiryana store,Single door 300 L,2.0,1,4.1,1,407,0.6,132,4150,46500
+CL-20278,Giaspura,30.86416,75.88657,Kiryana store,Mini 110 L,9.9,2,7.6,0,372,4.8,131,5950,50000
+CL-20279,Dugri,30.85335,75.82836,Kiryana store,Double door 400 L,0.9,1,2.8,0,396,1.2,41,2450,42500
+CL-20280,Ferozepur Road,30.88529,75.8011,Tea / juice stall,Single door 300 L,2.6,1,5.0,0,39,2.7,98,4550,26500
+CL-20281,Civil Lines,30.90884,75.83661,Sweet shop,Double door 400 L,8.8,1,5.7,1,147,2.1,121,5800,64000
+CL-20282,Sarabha Nagar,30.88764,75.81125,Dhaba,Single door 300 L,2.8,1,5.1,0,241,0.5,221,2000,48500
+CL-20283,Model Town,30.89426,75.83384,Kiryana store,Mini 110 L,1.2,0,4.1,0,194,0.0,95,0,41500
+CL-20284,Giaspura,30.86332,75.88586,Kiryana store,Mini 110 L,2.9,2,5.8,0,181,6.2,93,7750,58500
+CL-20285,Shimlapuri,30.88739,75.88727,Tea / juice stall,Double door 400 L,1.6,1,5.5,0,193,4.5,92,2450,9500
+CL-20286,Ferozepur Road,30.89165,75.82324,Kiryana store,Single door 300 L,0.7,0,4.6,0,53,0.9,52,0,16500
+CL-20287,BRS Nagar,30.88846,75.79315,Kiryana store,Mini 110 L,4.2,1,5.6,2,235,2.1,64,4050,41500
+CL-20288,Ferozepur Road,30.90022,75.81737,Sweet shop,Single door 300 L,0.9,2,5.1,0,197,1.3,94,7850,70000
+CL-20289,Chandigarh Road,30.91405,75.88636,Cafe / fast food,Single door 300 L,4.5,0,5.1,0,274,1.7,130,0,74000
+CL-20290,Model Town,30.88576,75.84859,Kiryana store,Single door 300 L,2.5,0,4.2,0,376,2.8,99,0,55500
+CL-20291,Haibowal,30.92494,75.83339,Cafe / fast food,Single door 300 L,4.5,0,7.2,0,88,4.9,118,0,55000
+CL-20292,Ghumar Mandi,30.90199,75.84375,Departmental store,Single door 300 L,3.5,2,6.7,0,378,1.3,182,7450,127500
+CL-20293,Giaspura,30.85808,75.88491,Kiryana store,Mini 110 L,6.7,2,8.9,1,287,4.9,90,8300,42500
+CL-20294,Jamalpur,30.9212,75.90763,Sweet shop,Single door 300 L,7.2,1,5.6,0,52,3.6,101,1550,30000
+CL-20295,Sarabha Nagar,30.88117,75.82039,Cafe / fast food,Mini 110 L,3.4,1,6.1,0,323,0.0,86,2500,88500
+CL-20296,Shimlapuri,30.87691,75.88227,Dhaba,Single door 300 L,2.7,0,7.5,3,170,4.5,215,0,101500
+CL-20297,Shimlapuri,30.88662,75.87343,Kiryana store,Single door 300 L,6.4,2,6.7,0,262,4.0,116,8000,42500
+CL-20298,Shimlapuri,30.87897,75.87801,Kiryana store,Double door 400 L,6.5,3,7.2,1,204,4.8,120,15250,49500
+CL-20299,Jamalpur,30.92328,75.90257,Kiryana store,Double door 400 L,2.1,1,3.9,0,416,2.9,67,4650,57000
+CL-20300,Model Town,30.87936,75.84613,Cafe / fast food,Single door 300 L,3.6,0,4.8,0,180,1.7,160,0,38000
+CL-20301,Sarabha Nagar,30.88157,75.81947,Departmental store,Mini 110 L,2.8,1,4.5,0,389,1.1,295,5100,55500
+CL-20302,Chandigarh Road,30.90569,75.90409,Tea / juice stall,Mini 110 L,6.4,1,5.8,0,7,3.0,115,4200,16500
+CL-20303,BRS Nagar,30.8916,75.79384,Tea / juice stall,Double door 400 L,10.2,5,11.1,1,256,1.3,80,16350,11000
+CL-20304,Sarabha Nagar,30.87791,75.81934,Sweet shop,Single door 300 L,3.2,1,6.2,0,13,1.5,67,6400,81000
+CL-20305,Dugri,30.86208,75.82759,Departmental store,Single door 300 L,4.6,0,5.2,0,85,3.1,370,0,103000
+CL-20306,Dugri,30.87148,75.84334,Departmental store,Double door 400 L,3.4,0,3.3,0,102,2.3,122,0,53500
+CL-20307,Model Town,30.88922,75.83495,Kiryana store,Single door 300 L,6.4,1,6.7,0,47,3.5,47,3300,33000
+CL-20308,Giaspura,30.8676,75.88419,Kiryana store,Double door 400 L,2.9,2,6.4,0,265,4.0,124,7950,57500
+CL-20309,Chandigarh Road,30.90873,75.87903,Cafe / fast food,Double door 400 L,12.0,4,9.9,1,218,2.0,178,17850,96000
+CL-20310,Chaura Bazaar,30.91458,75.84812,Dhaba,Mini 110 L,2.1,3,7.0,2,139,0.6,145,14350,89500
+CL-20311,Dugri,30.8659,75.82169,Dhaba,Mini 110 L,4.3,2,7.5,1,116,1.1,233,8050,72000
+CL-20312,BRS Nagar,30.88724,75.79701,Tea / juice stall,Single door 300 L,3.8,3,7.3,0,293,2.8,41,11600,24500
+CL-20313,Haibowal,30.92865,75.8168,Kiryana store,Double door 400 L,2.0,1,3.5,0,100,4.0,109,5050,41500
+CL-20314,BRS Nagar,30.89122,75.80599,Tea / juice stall,Double door 400 L,3.9,1,6.5,0,390,0.8,115,5800,9500
+CL-20315,Civil Lines,30.91194,75.83157,Departmental store,Single door 300 L,2.7,3,6.0,0,378,1.1,308,14550,87500
+CL-20316,Ghumar Mandi,30.89865,75.83821,Kiryana store,Double door 400 L,2.3,1,4.2,0,78,1.4,113,4750,15500
+CL-20317,Civil Lines,30.90763,75.84572,Sweet shop,Double door 400 L,7.6,2,6.6,1,356,0.7,192,3600,28000
+CL-20318,Civil Lines,30.91504,75.84342,Sweet shop,Double door 400 L,2.1,0,5.2,0,361,2.5,134,0,43500
+CL-20319,Civil Lines,30.91138,75.83535,Cafe / fast food,Double door 400 L,5.0,1,6.5,3,79,2.5,204,2000,49500
+CL-20320,BRS Nagar,30.88621,75.79517,Cafe / fast food,Single door 300 L,4.1,0,7.3,0,132,2.1,71,0,60000
+CL-20321,Sarabha Nagar,30.88886,75.82208,Sweet shop,Double door 400 L,7.2,2,5.7,0,123,0.0,64,10050,38500
+CL-20322,Jamalpur,30.9205,75.91254,Departmental store,Single door 300 L,1.4,0,4.8,0,232,3.4,121,0,134500
+CL-20323,Chandigarh Road,30.91278,75.89953,Kiryana store,Single door 300 L,0.4,0,2.0,0,30,3.6,118,0,40500
+CL-20324,Chaura Bazaar,30.91246,75.8553,Dhaba,Single door 300 L,1.7,0,3.6,0,122,2.7,143,0,86000
+CL-20325,Giaspura,30.86088,75.88185,Sweet shop,Double door 400 L,2.1,1,6.6,1,15,5.7,157,5500,66000
+CL-20326,Civil Lines,30.9101,75.8508,Tea / juice stall,Single door 300 L,12.0,3,8.7,3,383,0.0,61,11450,18000
+CL-20327,Jamalpur,30.92716,75.90414,Kiryana store,Double door 400 L,5.4,2,6.1,1,389,6.1,119,3750,38500
+CL-20328,Shimlapuri,30.87347,75.87035,Kiryana store,Single door 300 L,3.3,0,5.4,0,39,5.0,72,0,25000
+CL-20329,Shimlapuri,30.87004,75.872,Kiryana store,Single door 300 L,5.2,1,6.4,0,374,5.2,117,4600,37500
+CL-20330,Focal Point,30.89067,75.90518,Cafe / fast food,Single door 300 L,3.8,2,5.9,1,47,3.7,203,5150,65000
+CL-20331,Model Town,30.89587,75.83852,Departmental store,Single door 300 L,1.7,0,4.0,0,74,1.6,326,0,67000
+CL-20332,Ghumar Mandi,30.89932,75.83701,Kiryana store,Double door 400 L,4.4,1,5.1,0,369,2.0,87,1700,36000
+CL-20333,Dugri,30.85401,75.83701,Kiryana store,Single door 300 L,2.1,1,4.5,0,184,1.9,81,2250,25500
+CL-20334,Dugri,30.86098,75.83936,Sweet shop,Single door 300 L,7.7,1,5.6,0,249,3.7,116,4750,45000
+CL-20335,Focal Point,30.89082,75.90551,Cafe / fast food,Single door 300 L,3.0,0,4.4,0,81,5.1,86,0,80000
+CL-20336,Chaura Bazaar,30.91882,75.86036,Kiryana store,Mini 110 L,5.8,1,6.6,1,339,2.0,54,3800,59000
+CL-20337,Jamalpur,30.91858,75.91759,Cafe / fast food,Double door 400 L,2.0,2,5.0,0,394,4.3,138,6900,75500
+CL-20338,Civil Lines,30.91244,75.85297,Sweet shop,Double door 400 L,1.9,0,5.2,0,32,0.0,77,0,25000
+CL-20339,Sarabha Nagar,30.88176,75.81002,Sweet shop,Mini 110 L,6.3,0,3.3,0,107,1.3,174,0,47000
+CL-20340,Giaspura,30.8704,75.87864,Sweet shop,Double door 400 L,4.2,2,7.3,1,401,4.5,125,7500,69500
+CL-20341,Model Town,30.8899,75.83492,Dhaba,Single door 300 L,1.1,1,4.5,0,295,0.0,236,2650,39000
+CL-20342,Chaura Bazaar,30.93062,75.8464,Dhaba,Single door 300 L,4.4,2,7.9,0,353,3.5,197,8650,76500
+CL-20343,Ferozepur Road,30.90269,75.8061,Dhaba,Single door 300 L,1.6,0,4.0,0,209,2.9,82,0,53000
+CL-20344,Model Town,30.88697,75.85066,Kiryana store,Double door 400 L,1.8,0,5.1,0,417,1.0,92,0,19000
+CL-20345,Giaspura,30.86693,75.8825,Kiryana store,Single door 300 L,6.7,1,4.7,0,412,6.6,127,6000,45500
+CL-20346,Ghumar Mandi,30.91166,75.84789,Cafe / fast food,Mini 110 L,3.9,2,7.4,1,340,2.8,137,8650,76500
+CL-20347,Shimlapuri,30.87859,75.87727,Tea / juice stall,Single door 300 L,2.6,0,4.3,0,209,3.6,102,0,28000
+CL-20348,Ferozepur Road,30.8935,75.80911,Sweet shop,Mini 110 L,1.5,0,3.6,0,269,0.7,134,0,68000
+CL-20349,Jamalpur,30.92508,75.91592,Kiryana store,Double door 400 L,4.6,2,4.7,0,341,4.4,66,6750,40000
+CL-20350,Dugri,30.86079,75.84792,Dhaba,Single door 300 L,5.4,3,7.2,1,116,2.1,128,11800,101000
+CL-20351,Model Town,30.88942,75.84662,Kiryana store,Single door 300 L,8.8,2,5.8,2,189,0.6,98,8850,37500
+CL-20352,Ferozepur Road,30.90189,75.80484,Departmental store,Single door 300 L,3.0,0,5.5,0,237,0.8,289,0,116500
+CL-20353,Haibowal,30.93139,75.82063,Tea / juice stall,Mini 110 L,1.5,0,3.0,0,280,3.9,64,0,23000
+CL-20354,BRS Nagar,30.88899,75.79205,Kiryana store,Single door 300 L,7.3,0,7.8,0,40,2.7,63,0,47000
+CL-20355,Focal Point,30.88836,75.90634,Dhaba,Single door 300 L,12.0,0,6.7,0,29,1.6,244,0,111000
+CL-20356,Model Town,30.89872,75.85741,Sweet shop,Double door 400 L,3.3,1,8.7,2,331,0.0,148,3000,37500
+CL-20357,Ghumar Mandi,30.90588,75.8312,Tea / juice stall,Single door 300 L,3.0,0,6.1,1,413,2.4,63,0,21500
+CL-20358,Chaura Bazaar,30.91534,75.85771,Kiryana store,Mini 110 L,3.4,3,7.9,1,135,3.3,50,12550,31000
+CL-20359,Jamalpur,30.91685,75.92054,Sweet shop,Mini 110 L,2.3,2,4.4,0,375,3.7,97,6450,77000
+CL-20360,Haibowal,30.92983,75.81761,Kiryana store,Double door 400 L,4.1,0,2.7,0,301,2.8,77,0,39000
+CL-20361,Civil Lines,30.89827,75.85301,Departmental store,Double door 400 L,0.7,2,3.2,0,321,2.4,148,5900,133500
+CL-20362,Haibowal,30.91901,75.82536,Kiryana store,Single door 300 L,2.7,0,3.8,0,222,2.0,124,0,52500
+CL-20363,Jamalpur,30.92201,75.90923,Departmental store,Single door 300 L,1.3,0,3.1,0,36,4.1,367,0,129000
+CL-20364,Jamalpur,30.91802,75.92136,Kiryana store,Single door 300 L,1.6,1,5.1,0,274,5.2,93,1850,50000
+CL-20365,Focal Point,30.88209,75.90955,Dhaba,Single door 300 L,8.9,2,8.9,2,385,4.0,144,11700,33000
+CL-20366,Haibowal,30.93022,75.82121,Cafe / fast food,Mini 110 L,2.4,3,4.4,0,207,1.6,82,10800,97000
+CL-20367,Model Town,30.89575,75.84689,Tea / juice stall,Single door 300 L,1.5,0,5.5,0,164,1.4,85,0,20000
+CL-20368,Dugri,30.85863,75.83961,Kiryana store,Single door 300 L,6.4,2,4.8,0,261,3.0,132,8350,30000
+CL-20369,BRS Nagar,30.89086,75.8012,Cafe / fast food,Double door 400 L,2.8,2,5.1,0,213,0.0,159,7250,42500
+CL-20370,Jamalpur,30.92985,75.91211,Cafe / fast food,Single door 300 L,2.3,2,5.5,0,80,3.5,134,8600,52500
+CL-20371,Model Town,30.89976,75.84485,Tea / juice stall,Single door 300 L,12.0,3,8.7,1,113,2.3,64,10350,30500
+CL-20372,BRS Nagar,30.89864,75.81086,Tea / juice stall,Double door 400 L,1.1,0,3.8,0,74,1.4,57,0,24500
+CL-20373,Chaura Bazaar,30.9109,75.85422,Dhaba,Double door 400 L,8.7,3,8.1,2,274,5.1,245,15400,103500
+CL-20374,Jamalpur,30.90758,75.91199,Dhaba,Double door 400 L,5.8,2,6.1,2,283,4.3,86,10200,105500
+CL-20375,Model Town,30.89723,75.83953,Kiryana store,Single door 300 L,5.1,0,4.8,1,132,1.9,135,0,50000
+CL-20376,Chandigarh Road,30.9174,75.89516,Cafe / fast food,Single door 300 L,4.2,1,4.6,0,277,3.2,90,2850,96500
+CL-20377,Chaura Bazaar,30.9129,75.85368,Cafe / fast food,Mini 110 L,4.4,0,6.1,0,83,3.4,90,0,82500
+CL-20378,Dugri,30.85447,75.82925,Kiryana store,Double door 400 L,3.7,0,5.8,1,253,2.1,50,0,49000
+CL-20379,Shimlapuri,30.87133,75.88069,Kiryana store,Double door 400 L,5.3,2,4.1,0,186,4.2,136,6350,58500
+CL-20380,BRS Nagar,30.8796,75.80138,Dhaba,Single door 300 L,6.4,1,8.0,1,97,2.1,221,5200,64000
+CL-20381,Model Town,30.89679,75.83674,Kiryana store,Single door 300 L,3.1,0,4.9,0,280,0.9,106,0,58000
+CL-20382,Dugri,30.85635,75.83804,Dhaba,Double door 400 L,1.4,0,5.0,1,66,1.6,154,0,53500
+CL-20383,Jamalpur,30.92615,75.92149,Departmental store,Single door 300 L,6.8,0,5.4,0,111,2.4,220,0,106000
+CL-20384,Jamalpur,30.91648,75.91102,Cafe / fast food,Single door 300 L,2.4,1,3.8,1,337,1.3,131,5500,32000
+CL-20385,Dugri,30.85883,75.83765,Dhaba,Mini 110 L,3.9,0,3.1,0,240,2.3,117,0,70500
+CL-20386,Focal Point,30.88285,75.89772,Sweet shop,Single door 300 L,5.9,3,7.6,2,257,2.6,62,15000,68500
+CL-20387,Chaura Bazaar,30.91458,75.8635,Sweet shop,Single door 300 L,3.3,0,6.3,2,20,2.5,170,0,87500
+CL-20388,Model Town,30.88466,75.83874,Kiryana store,Single door 300 L,3.9,0,3.9,0,130,0.7,123,0,46000
+CL-20389,Focal Point,30.88525,75.90441,Kiryana store,Double door 400 L,5.2,1,7.3,3,245,4.0,48,5250,39000
+CL-20390,Shimlapuri,30.88167,75.8759,Departmental store,Mini 110 L,3.5,1,4.6,0,80,2.7,172,5750,131000
+CL-20391,Sarabha Nagar,30.88513,75.8225,Cafe / fast food,Single door 300 L,5.4,2,8.1,0,384,2.0,234,7150,33500
+CL-20392,Sarabha Nagar,30.87988,75.79797,Kiryana store,Single door 300 L,3.0,0,4.0,0,188,0.8,71,0,49000
+CL-20393,Civil Lines,30.9083,75.83467,Tea / juice stall,Mini 110 L,11.2,5,9.8,1,39,1.7,96,17250,34000
+CL-20394,Civil Lines,30.90555,75.84381,Sweet shop,Single door 300 L,4.2,1,5.9,1,197,1.4,171,2500,42000
+CL-20395,Dugri,30.85399,75.82823,Kiryana store,Single door 300 L,2.5,0,2.9,0,192,3.1,89,0,39000
+CL-20396,BRS Nagar,30.88011,75.79524,Tea / juice stall,Single door 300 L,3.0,1,6.0,2,66,1.7,50,3600,34500
+CL-20397,Ghumar Mandi,30.90903,75.8437,Cafe / fast food,Single door 300 L,3.9,1,4.9,0,330,1.8,166,5950,36000
+CL-20398,Giaspura,30.86052,75.87923,Cafe / fast food,Single door 300 L,4.6,1,8.2,2,262,4.0,91,1700,28000
+CL-20399,Chaura Bazaar,30.91222,75.85527,Tea / juice stall,Double door 400 L,3.0,0,2.6,0,310,3.0,54,0,19500
+CL-20400,Chandigarh Road,30.91386,75.89678,Kiryana store,Double door 400 L,1.5,0,3.6,0,149,2.2,135,0,17500
+CL-20401,Chaura Bazaar,30.91188,75.84881,Dhaba,Double door 400 L,3.6,0,3.7,0,200,2.8,111,0,106500
+CL-20402,Shimlapuri,30.88241,75.88028,Sweet shop,Mini 110 L,0.9,1,3.7,0,413,3.5,138,5950,61500
+CL-20403,Chandigarh Road,30.90515,75.88469,Dhaba,Single door 300 L,7.9,2,8.6,2,174,4.5,96,4400,118500
+CL-20404,Shimlapuri,30.86867,75.88589,Kiryana store,Single door 300 L,1.9,2,5.6,0,57,4.2,69,5550,39500
+CL-20405,Shimlapuri,30.87871,75.88412,Sweet shop,Double door 400 L,9.5,4,9.7,1,115,3.8,174,13500,64000
+CL-20406,Model Town,30.89422,75.85031,Tea / juice stall,Double door 400 L,0.8,1,3.3,0,260,1.7,43,3700,18500
+CL-20407,Giaspura,30.86554,75.89432,Departmental store,Mini 110 L,2.8,0,3.9,0,375,5.4,351,0,64000
+CL-20408,Civil Lines,30.91578,75.8406,Kiryana store,Single door 300 L,4.7,1,3.7,0,119,0.0,135,2950,15000
+CL-20409,Haibowal,30.91523,75.81758,Kiryana store,Single door 300 L,2.7,1,5.4,0,272,4.1,77,3800,42500
+CL-20410,Focal Point,30.89337,75.8974,Kiryana store,Mini 110 L,8.6,4,8.7,1,41,4.9,46,15750,37500
+CL-20411,Chandigarh Road,30.91679,75.89097,Departmental store,Double door 400 L,4.1,0,4.1,0,373,4.9,167,0,144500
+CL-20412,Focal Point,30.88572,75.90232,Kiryana store,Mini 110 L,3.0,1,2.4,0,91,3.4,81,6400,45500
+CL-20413,Chaura Bazaar,30.91837,75.85886,Cafe / fast food,Single door 300 L,0.8,0,3.2,0,154,3.7,85,0,54000
+CL-20414,Chaura Bazaar,30.92247,75.85625,Cafe / fast food,Mini 110 L,5.4,3,6.4,1,70,2.4,116,12650,62000
+CL-20415,Model Town,30.88753,75.83399,Kiryana store,Single door 300 L,3.2,2,7.1,1,172,0.0,131,7800,26500
+CL-20416,Jamalpur,30.9245,75.91797,Kiryana store,Single door 300 L,3.5,0,5.5,0,13,3.4,50,0,38500
+CL-20417,Chandigarh Road,30.91828,75.88039,Dhaba,Double door 400 L,5.7,4,7.5,1,203,1.4,81,14400,34000
+CL-20418,Model Town,30.90018,75.84304,Tea / juice stall,Double door 400 L,5.3,2,6.7,0,19,0.0,119,9550,10500
+CL-20419,Chandigarh Road,30.90699,75.88022,Kiryana store,Mini 110 L,3.6,1,4.8,0,235,5.0,121,3150,27500
+CL-20420,Giaspura,30.86529,75.87759,Tea / juice stall,Single door 300 L,1.5,1,5.8,0,250,5.6,39,4500,31500
+CL-20421,Focal Point,30.88996,75.89794,Kiryana store,Single door 300 L,4.2,3,5.7,0,46,4.6,78,9300,16500
+CL-20422,Giaspura,30.86931,75.88398,Kiryana store,Double door 400 L,1.4,0,4.9,0,287,5.8,67,0,29000
+CL-20423,Haibowal,30.93215,75.82809,Departmental store,Double door 400 L,5.7,0,4.0,0,188,3.9,191,0,82500
+CL-20424,Giaspura,30.85967,75.87828,Kiryana store,Double door 400 L,3.6,2,4.3,0,284,5.0,50,8900,27500
+CL-20425,Model Town,30.89393,75.84365,Kiryana store,Single door 300 L,2.7,1,4.1,0,10,2.4,44,5000,37500
+CL-20426,Ghumar Mandi,30.90536,75.82883,Cafe / fast food,Single door 300 L,3.1,0,4.9,0,138,2.2,118,0,92000
+CL-20427,Haibowal,30.92492,75.82815,Dhaba,Single door 300 L,9.0,0,5.8,1,253,4.4,129,0,58000
+CL-20428,Haibowal,30.9243,75.82347,Tea / juice stall,Single door 300 L,2.0,2,5.5,0,28,4.2,75,8200,23000
+CL-20429,Jamalpur,30.92196,75.90695,Sweet shop,Double door 400 L,1.1,0,4.3,0,317,3.2,193,0,77500
+CL-20430,Sarabha Nagar,30.87659,75.811,Dhaba,Single door 300 L,3.7,0,4.9,0,87,0.0,210,0,58000
+CL-20431,Focal Point,30.89281,75.90958,Kiryana store,Mini 110 L,1.4,0,4.4,0,180,2.8,66,0,38500
+CL-20432,Chandigarh Road,30.9144,75.88773,Sweet shop,Single door 300 L,1.0,0,4.7,0,107,4.3,66,0,74500
+CL-20433,BRS Nagar,30.88285,75.79711,Kiryana store,Single door 300 L,3.8,2,5.0,0,248,0.1,103,9950,32000
+CL-20434,Chandigarh Road,30.91227,75.89741,Cafe / fast food,Single door 300 L,1.5,0,2.9,0,410,1.6,184,0,58000
+CL-20435,Dugri,30.86294,75.84257,Sweet shop,Single door 300 L,2.4,0,3.7,0,300,3.6,163,0,51000
+CL-20436,Civil Lines,30.91117,75.84225,Sweet shop,Double door 400 L,1.8,1,3.7,0,243,1.3,183,1750,45500
+CL-20437,Chaura Bazaar,30.9091,75.85983,Dhaba,Double door 400 L,1.3,0,4.4,0,227,3.0,196,0,63000
+CL-20438,Haibowal,30.93996,75.81546,Kiryana store,Single door 300 L,3.8,1,3.4,0,167,1.1,127,3200,20000
+CL-20439,Jamalpur,30.91493,75.91745,Departmental store,Double door 400 L,4.3,1,4.5,0,205,4.6,296,2800,121500
+CL-20440,Ferozepur Road,30.89605,75.80374,Departmental store,Single door 300 L,3.7,1,7.4,0,201,1.1,210,4400,100500
+CL-20441,Ghumar Mandi,30.90528,75.83298,Kiryana store,Single door 300 L,5.1,1,6.6,2,212,3.1,86,4600,49000
+CL-20442,Shimlapuri,30.88498,75.86406,Kiryana store,Single door 300 L,3.4,1,5.3,0,350,3.7,72,6400,32000
+CL-20443,Sarabha Nagar,30.87573,75.81513,Tea / juice stall,Mini 110 L,9.4,2,5.9,0,273,0.3,60,4900,23500
+CL-20444,Chandigarh Road,30.90758,75.88654,Cafe / fast food,Single door 300 L,2.8,2,6.6,1,158,3.9,132,8800,60000
+CL-20445,Ghumar Mandi,30.90121,75.84533,Kiryana store,Single door 300 L,5.4,1,5.6,1,41,0.8,60,5850,55000
+CL-20446,Ferozepur Road,30.89169,75.81298,Tea / juice stall,Single door 300 L,4.3,0,5.8,1,311,0.5,77,0,9000
+CL-20447,Civil Lines,30.90532,75.84196,Kiryana store,Single door 300 L,0.8,1,2.6,0,390,1.1,87,5600,44000
+CL-20448,Focal Point,30.89678,75.89492,Dhaba,Mini 110 L,2.6,0,4.6,0,28,4.5,148,0,114000
+CL-20449,Giaspura,30.86143,75.89143,Kiryana store,Double door 400 L,2.7,3,5.9,1,341,4.3,131,9800,47500
+CL-20450,Focal Point,30.88882,75.91057,Kiryana store,Double door 400 L,3.3,2,6.4,0,75,3.1,108,7050,18500
+CL-20451,Chandigarh Road,30.91281,75.89657,Tea / juice stall,Single door 300 L,7.3,2,7.6,0,177,0.0,52,8150,26000
+CL-20452,Dugri,30.86689,75.8399,Sweet shop,Single door 300 L,1.8,1,5.1,0,309,1.5,63,4900,34000
+CL-20453,Ferozepur Road,30.91002,75.80589,Sweet shop,Single door 300 L,3.7,0,4.8,0,291,1.9,99,0,34000
+CL-20454,Jamalpur,30.93121,75.90767,Sweet shop,Single door 300 L,10.2,2,5.6,0,411,4.3,77,10750,68500
+CL-20455,Ghumar Mandi,30.91125,75.83212,Departmental store,Mini 110 L,2.7,1,5.4,0,227,2.4,173,6000,63000
+CL-20456,BRS Nagar,30.88802,75.79872,Kiryana store,Double door 400 L,4.7,0,4.0,0,42,0.4,43,0,33000
+CL-20457,Shimlapuri,30.8792,75.87364,Kiryana store,Single door 300 L,4.0,1,5.7,0,378,2.7,49,4400,45000
+CL-20458,Ferozepur Road,30.90137,75.80432,Kiryana store,Single door 300 L,5.4,3,7.9,1,300,2.8,42,12250,43500
+CL-20459,Model Town,30.89302,75.834,Departmental store,Mini 110 L,2.8,0,4.5,0,226,0.7,334,0,164500
+CL-20460,Ghumar Mandi,30.90808,75.84133,Kiryana store,Double door 400 L,6.8,0,6.0,0,268,2.7,81,0,51000
+CL-20461,Sarabha Nagar,30.88397,75.81392,Kiryana store,Single door 300 L,2.0,0,3.0,0,166,1.1,76,0,36500
+CL-20462,Ghumar Mandi,30.90297,75.83834,Sweet shop,Double door 400 L,2.3,0,2.2,0,12,1.3,64,0,52000
+CL-20463,Haibowal,30.92727,75.81673,Departmental store,Single door 300 L,3.3,2,6.0,1,337,2.4,221,4600,157500
+CL-20464,Civil Lines,30.91137,75.84106,Cafe / fast food,Double door 400 L,3.2,0,3.0,0,79,0.4,93,0,26000
+CL-20465,Chandigarh Road,30.92154,75.88288,Sweet shop,Mini 110 L,2.5,1,5.2,0,310,2.1,189,2350,55500
+CL-20466,Sarabha Nagar,30.88905,75.82669,Dhaba,Mini 110 L,3.7,0,4.2,1,415,1.4,100,0,52500
+CL-20467,BRS Nagar,30.90078,75.79474,Kiryana store,Single door 300 L,6.0,0,7.5,1,416,0.5,137,0,35500
+CL-20468,Shimlapuri,30.87177,75.88094,Departmental store,Single door 300 L,1.7,0,2.4,0,159,3.7,151,0,122500
+CL-20469,Shimlapuri,30.87239,75.88858,Kiryana store,Double door 400 L,3.1,1,5.9,0,178,3.7,75,1800,40000
+CL-20470,Shimlapuri,30.88546,75.88376,Cafe / fast food,Mini 110 L,1.8,1,4.3,0,14,3.1,153,2650,45000
+CL-20471,Haibowal,30.92976,75.82529,Kiryana store,Single door 300 L,3.6,1,6.6,0,7,3.5,105,6200,15500
+CL-20472,Ferozepur Road,30.90164,75.80365,Sweet shop,Single door 300 L,6.5,2,8.7,1,303,3.1,87,6650,64500
+CL-20473,Haibowal,30.92155,75.81709,Sweet shop,Mini 110 L,0.4,0,5.3,0,31,5.0,148,0,82500
+CL-20474,Model Town,30.89531,75.84401,Departmental store,Mini 110 L,5.7,1,6.7,0,253,3.2,344,3150,135500
+CL-20475,Chaura Bazaar,30.91484,75.84567,Cafe / fast food,Double door 400 L,7.3,1,7.2,1,93,3.4,185,5200,42000
+CL-20476,Focal Point,30.88247,75.89363,Departmental store,Mini 110 L,1.9,0,4.9,0,130,4.7,269,0,113000
+CL-20477,Civil Lines,30.90412,75.83874,Dhaba,Double door 400 L,2.9,1,5.5,0,27,0.6,251,4950,69500
+CL-20478,Jamalpur,30.91919,75.91393,Departmental store,Single door 300 L,2.2,1,4.8,0,283,5.9,238,2700,97500
+CL-20479,Haibowal,30.93477,75.83327,Dhaba,Single door 300 L,0.4,0,5.1,0,166,2.9,239,0,58000
+CL-20480,Dugri,30.86305,75.84037,Cafe / fast food,Single door 300 L,3.8,0,3.3,0,73,0.6,170,0,79500
+CL-20481,Dugri,30.85445,75.83424,Kiryana store,Single door 300 L,2.7,0,5.4,0,303,2.4,54,0,39000
+CL-20482,Focal Point,30.88114,75.91487,Kiryana store,Single door 300 L,2.2,0,5.5,1,415,6.8,118,0,45000
+CL-20483,Shimlapuri,30.88343,75.87529,Dhaba,Single door 300 L,6.9,3,8.1,2,273,4.9,80,10100,90000
+CL-20484,Ghumar Mandi,30.90518,75.83678,Cafe / fast food,Double door 400 L,1.5,0,4.1,0,33,1.9,140,0,95000
+CL-20485,Chandigarh Road,30.90325,75.90046,Cafe / fast food,Single door 300 L,2.6,2,7.7,0,115,2.3,204,9500,69500
+CL-20486,Haibowal,30.9313,75.8232,Departmental store,Double door 400 L,12.0,4,10.6,0,335,2.2,277,11850,151000
+CL-20487,Model Town,30.89401,75.84824,Cafe / fast food,Double door 400 L,2.7,2,4.3,0,295,1.4,173,10100,37000
+CL-20488,Haibowal,30.93762,75.82995,Kiryana store,Mini 110 L,3.2,0,3.9,0,96,4.9,96,0,50500
+CL-20489,Focal Point,30.89186,75.89815,Sweet shop,Single door 300 L,1.5,0,2.3,0,375,4.1,110,0,83500
+CL-20490,Chaura Bazaar,30.91227,75.85354,Sweet shop,Mini 110 L,4.0,1,7.1,0,200,4.0,130,3650,50500
+CL-20491,Jamalpur,30.92134,75.91824,Dhaba,Double door 400 L,4.1,1,5.2,0,279,4.7,118,4200,99000
+CL-20492,Shimlapuri,30.87597,75.87667,Tea / juice stall,Double door 400 L,1.9,0,3.8,0,288,5.3,32,0,31000
+CL-20493,Chandigarh Road,30.90797,75.89038,Kiryana store,Double door 400 L,2.4,1,3.6,0,401,1.7,40,2450,49500
+CL-20494,Shimlapuri,30.87026,75.87402,Sweet shop,Double door 400 L,7.3,1,6.6,2,15,4.5,91,2400,61000
+CL-20495,Ghumar Mandi,30.90014,75.83273,Departmental store,Single door 300 L,1.7,0,3.5,0,149,3.8,361,0,64000
+CL-20496,BRS Nagar,30.8779,75.79049,Kiryana store,Single door 300 L,1.4,1,5.0,0,282,0.7,128,3200,31000
+CL-20497,Ferozepur Road,30.90154,75.79888,Dhaba,Mini 110 L,6.8,1,5.3,0,327,3.6,172,5750,62000
+CL-20498,Chaura Bazaar,30.92337,75.85738,Kiryana store,Single door 300 L,3.9,0,4.7,0,327,4.3,71,0,33500
+CL-20499,Giaspura,30.85829,75.88669,Kiryana store,Single door 300 L,2.7,1,5.1,0,39,5.1,135,2150,27500
+CL-20500,Shimlapuri,30.87955,75.87832,Tea / juice stall,Double door 400 L,2.5,0,5.9,0,85,4.4,76,0,26000

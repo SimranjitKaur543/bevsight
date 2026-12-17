@@ -1,0 +1,16 @@
+Model Type,Age Years,Repairs Last 12M,Avg Internal Temp C,Complaints Last 90D,Days Since Service,Area Power Cuts Per Week,Daily Door Openings
+single door 300 l,5.3,2,5.3,0,347,3.7,111
+Mini 110 l,2.8,0,3.9,0,278,3.6,155
+DOUBLE DOOR 400 L,2.1,0,4.0,0,233,2.0,104
+DOUBLE DOOR 400 L,3.1,0,5.3,0,264,0.0,219
+Mini 110 l,1.6,0,3.4,0,112,1.0,330
+single door 300 l,4.3,0,5.4,0,144,5.5,89
+DOUBLE DOOR 400 L,4.9,2,6.9,1,256,2.7,117
+DOUBLE DOOR 400 L,1.2,2,6.3,0,246,1.5,55
+Mini 110 l,2.2,2,7.0,1,409,1.6,136
+single door 300 l,4.0,2,6.8,0,407,3.4,68
+single door 300 l,1.1,0,2.9,0,376,0.1,92
+single door 300 l,3.8,6,7.3,4,323,2.7,140
+single door 300 l,8.1,4,7.2,0,186,3.4,374
+DOUBLE DOOR 400 L,0.3,0,3.1,0,114,1.6,162
+DOUBLE DOOR 400 L,8.7,0,5.9,0,256,2.1,41

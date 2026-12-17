@@ -1,0 +1,36 @@
+cooler_id,area,shop_type,age_years,repairs_last_12m,avg_internal_temp_c,complaints_last_90d,days_since_service,area_power_cuts_per_week,daily_door_openings,model_type,repair_cost_last_12m,shop_monthly_sales_rs
+CL-20042,Chaura Bazaar,Dhaba,8.1,2,4.2,0,3,2.7,102,Single door 300 L,5900,89000
+CL-20344,Model Town,Kiryana store,1.8,0,4.2,0,3,1.0,92,Double door 400 L,0,19000
+CL-20299,Jamalpur,Kiryana store,2.1,1,4.2,0,3,2.9,67,Double door 400 L,4650,57000
+CL-20467,BRS Nagar,Kiryana store,6.0,0,4.2,0,3,0.5,137,Single door 300 L,0,35500
+CL-20466,Sarabha Nagar,Dhaba,3.7,0,4.2,0,3,1.4,100,Mini 110 L,0,52500
+CL-20168,Jamalpur,Cafe / fast food,0.5,0,4.2,0,3,4.5,140,Single door 300 L,0,99500
+CL-20224,Sarabha Nagar,Tea / juice stall,2.4,2,4.2,0,3,1.1,33,Single door 300 L,9100,17500
+CL-20482,Focal Point,Kiryana store,2.2,0,4.2,0,3,6.8,118,Single door 300 L,0,45000
+CL-20109,Civil Lines,Departmental store,1.8,1,4.2,0,3,0.0,262,Single door 300 L,4300,96500
+CL-20068,BRS Nagar,Cafe / fast food,12.0,6,4.2,0,3,2.1,207,Mini 110 L,26700,50000
+CL-20402,Shimlapuri,Sweet shop,0.9,1,4.2,0,3,3.5,138,Mini 110 L,5950,61500
+CL-20357,Ghumar Mandi,Tea / juice stall,3.0,0,4.2,0,3,2.4,63,Single door 300 L,0,21500
+CL-20150,Shimlapuri,Dhaba,2.9,1,4.2,0,3,4.4,186,Single door 300 L,2400,82500
+CL-20345,Giaspura,Kiryana store,6.7,1,4.2,0,3,6.6,127,Single door 300 L,6000,45500
+CL-20114,Giaspura,Kiryana store,5.2,1,4.2,0,3,5.0,57,Single door 300 L,2000,24000
+CL-20454,Jamalpur,Sweet shop,10.2,2,4.2,0,3,4.3,77,Single door 300 L,10750,68500
+CL-20164,Jamalpur,Dhaba,1.3,0,4.2,0,3,3.7,242,Single door 300 L,0,100500
+CL-20117,Dugri,Dhaba,1.1,0,4.2,0,3,2.2,151,Double door 400 L,0,55000
+CL-20434,Chandigarh Road,Cafe / fast food,1.5,0,4.2,0,3,1.6,184,Single door 300 L,0,58000
+CL-20094,Sarabha Nagar,Kiryana store,7.9,5,4.2,0,3,0.6,125,Single door 300 L,24150,23500
+NEW25-0001,Shimlapuri,Dhaba,0.8,0,2.6,0,172,3.5,143,Double door 400 L,0,31500
+NEW25-0002,BRS Nagar,Sweet shop,3.2,2,5.8,0,19,2.0,170,Single door 300 L,5350,26500
+NEW25-0003,Dugri,Dhaba,0.9,1,2.3,0,311,2.7,202,Single door 300 L,4400,79500
+NEW25-0004,Model Town,Dhaba,4.7,0,4.7,0,22,2.5,157,Single door 300 L,0,109500
+NEW25-0005,Chaura Bazaar,Kiryana store,9.5,1,6.6,2,327,3.5,67,Single door 300 L,2100,34000
+NEW25-0006,Jamalpur,Dhaba,4.6,0,3.9,0,312,4.0,124,Single door 300 L,0,43500
+NEW25-0007,Ghumar Mandi,Tea / juice stall,2.2,3,4.7,0,284,1.0,110,Double door 400 L,18100,30500
+NEW25-0008,Ferozepur Road,Dhaba,3.7,0,5.2,0,70,3.4,198,Single door 300 L,0,109500
+NEW25-0009,Shimlapuri,Dhaba,3.6,1,3.7,0,303,2.7,92,Single door 300 L,3800,73500
+NEW25-0010,Shimlapuri,Tea / juice stall,5.9,0,5.5,0,86,3.8,86,Mini 110 L,0,19500
+NEW25-0011,Model Town,Cafe / fast food,1.1,0,5.3,0,157,0.0,185,Mini 110 L,0,26000
+NEW25-0012,Shimlapuri,Departmental store,2.3,1,3.9,0,271,3.4,341,Single door 300 L,6000,111500
+NEW25-0013,Sarabha Nagar,Kiryana store,1.4,1,5.0,0,249,0.0,95,Mini 110 L,5300,50500
+NEW25-0014,BRS Nagar,Cafe / fast food,5.7,3,7.2,1,216,1.1,120,Double door 400 L,10500,61000
+NEW25-0015,Ferozepur Road,Tea / juice stall,4.3,0,3.2,0,220,2.4,74,Single door 300 L,0,33500

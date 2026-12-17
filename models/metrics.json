@@ -1,0 +1,79 @@
+{
+  "cooler": {
+    "best": "Logistic Regression",
+    "results": {
+      "Logistic Regression": {
+        "accuracy": 0.85,
+        "precision": 0.5670103092783505,
+        "recall": 0.7534246575342466,
+        "f1": 0.6470588235294118,
+        "roc_auc": 0.8602907293368522,
+        "confusion_matrix": [
+          [
+            285,
+            42
+          ],
+          [
+            18,
+            55
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 0.83,
+        "precision": 0.5252525252525253,
+        "recall": 0.7123287671232876,
+        "f1": 0.6046511627906976,
+        "roc_auc": 0.8562691131498471,
+        "confusion_matrix": [
+          [
+            280,
+            47
+          ],
+          [
+            21,
+            52
+          ]
+        ]
+      }
+    },
+    "importance": [
+      {
+        "feature": "Age (years)",
+        "importance": 0.050404256210464585
+      },
+      {
+        "feature": "Repairs in last 12 months",
+        "importance": 0.032880901512295266
+      },
+      {
+        "feature": "Days since last service",
+        "importance": 0.009597419462946677
+      },
+      {
+        "feature": "Inside temperature (\u00b0C)",
+        "importance": 0.007624314021197276
+      },
+      {
+        "feature": "Complaints in last 90 days",
+        "importance": 0.007293368522474997
+      },
+      {
+        "feature": "Door openings per day",
+        "importance": -0.0001340538729001528
+      },
+      {
+        "feature": "Power cuts per week (area)",
+        "importance": -0.0008127016044572666
+      },
+      {
+        "feature": "Cooler model",
+        "importance": -0.003636211302417125
+      }
+    ],
+    "n_train": 1600,
+    "n_test": 400,
+    "breakdown_rate": 0.182,
+    "threshold": 0.3
+  }
+}

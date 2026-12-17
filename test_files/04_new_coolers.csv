@@ -1,0 +1,41 @@
+cooler_id,area,shop_type,model_type,age_years,repairs_last_12m,avg_internal_temp_c,complaints_last_90d,days_since_service,area_power_cuts_per_week,daily_door_openings,repair_cost_last_12m,shop_monthly_sales_rs
+NEW-001,Chaura Bazaar,Tea / juice stall,Mini 110 L,1.6,0,5.5,0,73,2.5,32,0,14500
+NEW-002,Haibowal,Tea / juice stall,Single door 300 L,1.3,0,4.0,1,13,5.4,71,0,32500
+NEW-003,Chaura Bazaar,Cafe / fast food,Single door 300 L,1.7,0,3.9,0,76,3.2,195,0,35000
+NEW-004,Sarabha Nagar,Sweet shop,Double door 400 L,1.0,0,5.8,0,58,1.0,68,0,38500
+NEW-005,Model Town,Kiryana store,Double door 400 L,0.4,0,4.5,0,51,2.3,134,0,42500
+NEW-006,Dugri,Cafe / fast food,Double door 400 L,0.5,0,2.5,0,34,2.7,105,0,60500
+NEW-007,Dugri,Kiryana store,Mini 110 L,1.9,0,5.1,0,55,2.9,46,0,37500
+NEW-008,Dugri,Kiryana store,Single door 300 L,0.9,0,3.3,0,83,3.1,94,0,33500
+NEW-009,Ghumar Mandi,Sweet shop,Double door 400 L,0.6,0,4.3,0,46,0.0,159,0,63500
+NEW-010,Focal Point,Dhaba,Mini 110 L,1.3,0,3.2,0,70,4.5,182,0,95500
+NEW-011,Shimlapuri,Kiryana store,Single door 300 L,1.3,0,3.7,0,67,1.7,45,0,50000
+NEW-012,Ferozepur Road,Tea / juice stall,Double door 400 L,1.2,0,3.6,0,88,0.8,51,0,21000
+NEW-013,Haibowal,Cafe / fast food,Single door 300 L,1.4,0,4.5,0,11,5.2,136,0,65000
+NEW-014,Chaura Bazaar,Sweet shop,Double door 400 L,1.0,0,2.7,0,17,2.9,98,0,33500
+NEW-015,Civil Lines,Cafe / fast food,Single door 300 L,1.7,0,2.8,0,52,0.0,73,0,40000
+NEW-016,Giaspura,Cafe / fast food,Mini 110 L,2.0,0,5.2,0,73,3.3,204,0,93500
+NEW-017,Giaspura,Sweet shop,Single door 300 L,1.5,0,4.4,0,54,4.2,117,0,28500
+NEW-018,Ghumar Mandi,Kiryana store,Single door 300 L,1.3,0,5.7,1,69,2.0,126,0,50500
+NEW-019,Ferozepur Road,Cafe / fast food,Single door 300 L,1.4,0,4.5,0,27,3.2,148,0,50500
+NEW-020,Civil Lines,Kiryana store,Single door 300 L,1.9,0,5.3,0,41,0.9,130,0,28000
+NEW-021,Jamalpur,Tea / juice stall,Single door 300 L,1.4,0,5.6,0,54,4.2,69,0,9500
+NEW-022,Ferozepur Road,Sweet shop,Single door 300 L,1.4,0,6.3,1,35,2.9,101,0,45500
+NEW-023,Haibowal,Sweet shop,Single door 300 L,0.7,0,2.0,0,85,4.3,105,0,39000
+NEW-024,Chaura Bazaar,Kiryana store,Double door 400 L,1.9,0,4.3,0,87,2.7,124,0,37500
+NEW-025,Civil Lines,Kiryana store,Single door 300 L,0.5,0,3.4,0,55,1.1,74,0,45000
+NEW-026,Focal Point,Kiryana store,Single door 300 L,1.4,0,6.8,1,80,4.3,123,0,30500
+NEW-027,Chandigarh Road,Cafe / fast food,Single door 300 L,1.0,0,5.9,0,85,3.3,119,0,31000
+NEW-028,Shimlapuri,Kiryana store,Double door 400 L,1.2,0,3.4,0,15,2.9,101,0,30500
+NEW-029,Giaspura,Tea / juice stall,Single door 300 L,0.6,0,3.9,1,83,5.5,39,0,30500
+NEW-030,Focal Point,Tea / juice stall,Mini 110 L,1.5,0,5.8,0,75,3.7,100,0,34500
+NEW-031,Focal Point,Tea / juice stall,Mini 110 L,0.9,0,4.4,0,47,3.9,90,0,14500
+NEW-032,Shimlapuri,Cafe / fast food,Single door 300 L,1.1,0,2.4,0,59,5.6,70,0,58500
+NEW-033,Civil Lines,Departmental store,Double door 400 L,1.7,0,2.0,0,50,1.6,287,0,123000
+NEW-034,Model Town,Cafe / fast food,Single door 300 L,0.6,0,5.1,0,84,1.7,228,0,69500
+NEW-035,Ghumar Mandi,Kiryana store,Double door 400 L,1.0,0,2.2,0,70,1.8,102,0,45000
+NEW-036,Jamalpur,Kiryana store,Double door 400 L,1.2,0,4.9,0,70,5.0,105,0,55500
+NEW-037,Chaura Bazaar,Tea / juice stall,Single door 300 L,0.9,0,2.1,0,21,2.1,31,0,11500
+NEW-038,Focal Point,Kiryana store,Single door 300 L,1.5,0,3.5,0,27,3.8,99,0,56000
+NEW-039,BRS Nagar,Tea / juice stall,Double door 400 L,1.5,0,3.9,0,10,0.0,34,0,10000
+NEW-040,BRS Nagar,Sweet shop,Double door 400 L,1.5,0,4.3,0,35,1.6,155,0,29500
